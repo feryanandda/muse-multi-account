@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".MuseApplication"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Muse">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|uiMode|density"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".Acc0"
+            android:exported="false"
+            android:process=":acc0"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.fery.musemulti.acc0"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|uiMode|density"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".Acc1"
+            android:exported="false"
+            android:process=":acc1"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.fery.musemulti.acc1"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|uiMode|density"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".Acc2"
+            android:exported="false"
+            android:process=":acc2"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.fery.musemulti.acc2"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|uiMode|density"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".Acc3"
+            android:exported="false"
+            android:process=":acc3"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.fery.musemulti.acc3"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|uiMode|density"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".Acc4"
+            android:exported="false"
+            android:process=":acc4"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.fery.musemulti.acc4"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|uiMode|density"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".Acc5"
+            android:exported="false"
+            android:process=":acc5"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.fery.musemulti.acc5"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|uiMode|density"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".Acc6"
+            android:exported="false"
+            android:process=":acc6"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.fery.musemulti.acc6"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|uiMode|density"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".Acc7"
+            android:exported="false"
+            android:process=":acc7"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.fery.musemulti.acc7"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|uiMode|density"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".Acc8"
+            android:exported="false"
+            android:process=":acc8"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.fery.musemulti.acc8"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|uiMode|density"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".Acc9"
+            android:exported="false"
+            android:process=":acc9"
+            android:launchMode="singleTask"
+            android:taskAffinity="com.fery.musemulti.acc9"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|uiMode|density"
+            android:windowSoftInputMode="adjustResize" />
+
+    </application>
+</manifest>
